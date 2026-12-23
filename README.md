@@ -26,6 +26,8 @@
   <img src="https://img.shields.io/badge/License-MIT-22C55E" alt="MIT License">
 </p>
 
+[Watch the 8 second promo](assets/promo.mp4)
+
 ---
 
 ## Overview
